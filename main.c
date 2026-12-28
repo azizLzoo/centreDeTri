@@ -13,6 +13,7 @@
 
 int main( int argc , char * argv []) {
 
+    //mise en place des processus fils qui permettront de lancer affichage.c et tri.c
     pid_t affichage = fork();
     if(affichage == -1) {
         perror("fork affichage");
@@ -41,6 +42,9 @@ int main( int argc , char * argv []) {
         return EXIT_FAILURE;
     }
 
+
+    //Faire le code qui crée/ouvre le pipe qui va transmettre à tri.c de transmettre le COLIS 
+    //mettre la condition d'arret à 20 colis envoyés ou avec la commande QUIT
 
 
     
