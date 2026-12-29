@@ -23,3 +23,12 @@ typedef struct commande {
     typeCommande type;
     colis c;
 }commande;
+
+typedef struct etat_centre {
+    int total_colis;
+    double poids_total;
+    colis dernier_colis;
+    zone zA;
+    zone zB;
+    zone zC;
+}etat_centre;
