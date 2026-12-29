@@ -36,7 +36,6 @@ int main( int argc , char * argv []) {
         return EXIT_FAILURE;
     }
     if(tri == 0){//dans le fils 
-
         execl("./tri", "tri", pid_aff, NULL);
         perror("execl");
         return EXIT_FAILURE;
